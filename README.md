@@ -144,6 +144,7 @@ Le barème kilométrique est fixé chaque année par l'administration fiscale fr
 - [Modèle Excel de note de frais gratuit](https://scancompta.eu/modele-excel-note-de-frais) — Template prêt à l'emploi, conforme aux exigences françaises
 - [Modèle de devis freelance — Freebe](https://www.freebe.me/modeles/devis)
 - [Modèle de contrat freelance — Malt](https://www.malt.fr/resource/modele-contrat-freelance)
+- [Receipt Edit](https://receiptedit.com/invoice-generator) — Générateur gratuit de factures et de reçus, sans inscription, avec téléchargement PDF (pas de mentions obligatoires françaises ni de Factur-X).
 
 ---
 
