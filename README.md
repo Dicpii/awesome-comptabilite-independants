@@ -158,6 +158,23 @@ Le barème kilométrique est fixé chaque année par l'administration fiscale fr
 
 ---
 
+## Open Data — Référentiels CSV 2026 (téléchargement gratuit)
+
+Jeu de données ouvert au format CSV (UTF-8, licence CC BY 4.0) compilant les barèmes officiels 2026 applicables en France (sources : DGFiP, URSSAF, CGI, PCG) :
+
+| Fichier CSV | Contenu | Guide associé |
+|-------------|---------|---------------|
+| [`bareme_kilometrique_france_2026.csv`](./data/bareme_kilometrique_france_2026.csv) | Barème kilométrique 2026 (voitures 3 à 7 CV+, motos, cyclomoteurs, bonus +20 % électrique) | [Calculateur barème kilométrique 2026](https://scancompta.eu/frais-kilometriques-2026) |
+| [`baremes_urssaf_frais_professionnels_2026.csv`](./data/baremes_urssaf_frais_professionnels_2026.csv) | Plafonds URSSAF 2026 (repas, chantier, grand déplacement Paris/Province, cadeaux clients 73 €) | [Guide repas & plafonds URSSAF](https://scancompta.eu/blog/repas-affaires-urssaf-note-de-frais) |
+| [`taux_tva_et_deductibilite_france_2026.csv`](./data/taux_tva_et_deductibilite_france_2026.csv) | Taux de TVA (Métropole, DOM, Corse) et règles de récupération (hôtel, carburant, péages, resto) | [Double taux de TVA & déductibilité](https://scancompta.eu/blog/double-taux-tva-ticket-restaurant-export-sans-doublon) |
+| [`codes_comptables_pcg_notes_de_frais_france.csv`](./data/codes_comptables_pcg_notes_de_frais_france.csv) | Correspondance catégories de notes de frais ↔ codes comptables PCG (625, 606, 445660, 421/401) | [Guide codes comptables PCG](https://scancompta.eu/blog/codes-comptables-notes-de-frais-plan-comptable) |
+
+**Également disponible sur :**
+- **Kaggle (Usability 10/10 + Starter Notebook Python) :** [Voir le dataset sur Kaggle](https://www.kaggle.com/dickavenpierre)
+- **HuggingFace Datasets :** [Voir sur HuggingFace](https://huggingface.co/Dicpii)
+- **data.gouv.fr :** [Voir sur data.gouv.fr](https://www.data.gouv.fr/reuses/auto-completion-siret-et-pre-comptabilite-detablissements-scancompta)
+---
+
 ## Contribuer
 
 Les contributions sont les bienvenues ! Pour proposer une ressource :
