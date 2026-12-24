@@ -173,6 +173,9 @@ Jeu de données ouvert au format CSV (UTF-8, licence CC BY 4.0) compilant les ba
 - **Kaggle (Usability 10/10 + Starter Notebook Python) :** [Voir le dataset sur Kaggle](https://www.kaggle.com/dickavenpierre)
 - **HuggingFace Datasets :** [Voir sur HuggingFace](https://huggingface.co/Dicpii)
 - **data.gouv.fr :** [Voir sur data.gouv.fr](https://www.data.gouv.fr/organizations/scancompta/presentation)
+- **waleket.com :** [Voir sur waleket.com](https://wakelet.com/wake/R9uZI2Eqw4pMOnWyOdXXA)
+- **waleket.com :** [Voir sur waleket.com](https://wakelet.com/wake/dClEaMHOK2wJc)
+- **waleket.com :** [Voir sur waleket.com](https://wakelet.com/wake/DBxK76vf8csWBMFkThprT)
 ---
 
 ## Contribuer
