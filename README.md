@@ -144,6 +144,7 @@ Le barème kilométrique est fixé chaque année par l'administration fiscale fr
 - [Modèle Excel de note de frais gratuit](https://scancompta.eu/modele-excel-note-de-frais) — Template prêt à l'emploi, conforme aux exigences françaises
 - [Modèle de devis freelance — Freebe](https://www.freebe.me/modeles/devis)
 - [Modèle de contrat freelance — Malt](https://www.malt.fr/resource/modele-contrat-freelance)
+- [Mentions obligatoires d'une facture selon votre cas (z.ax)](https://z-ax.com/outils/mentions-obligatoires-facture/) : outil gratuit sans inscription : 8 questions (franchise de TVA, client pro ou particulier, autoliquidation...) et la liste exacte des mentions à faire figurer, dont les 4 nouvelles mentions de la facture électronique de 2027
 
 ---
 
