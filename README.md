@@ -44,6 +44,7 @@
 | [Freebe](https://www.freebe.me) | Devis, factures, comptabilité pour freelances | Payant |
 | [Tiime](https://www.tiime.fr) | Application comptable collaborative avec expert-comptable | Payant |
 | [QuickBooks France](https://quickbooks.intuit.com/fr/) | Comptabilité PME, bien intégré avec les banques | Payant |
+| [Lebak](https://lebak.fr) | Comptabilité en ligne : banque classée, factures relevées, TVA et bilan préparés | Payant |
 
 ---
 
@@ -144,6 +145,8 @@ Le barème kilométrique est fixé chaque année par l'administration fiscale fr
 - [Modèle Excel de note de frais gratuit](https://scancompta.eu/modele-excel-note-de-frais) — Template prêt à l'emploi, conforme aux exigences françaises
 - [Modèle de devis freelance — Freebe](https://www.freebe.me/modeles/devis)
 - [Modèle de contrat freelance — Malt](https://www.malt.fr/resource/modele-contrat-freelance)
+- [Vérificateur FEC](https://lebak.fr/verificateur-fec/) — Contrôle gratuit du fichier des écritures comptables dans le navigateur, sans envoi (code libre sur [GitHub](https://github.com/baptistekabel/verificateur-fec))
+- [Vérifier une facture électronique](https://lebak.fr/verifier-facture-electronique/) — Contrôle gratuit d'une facture Factur-X : SIREN, TVA, totaux, mentions (code libre sur [GitHub](https://github.com/baptistekabel/verificateur-facturx))
 - [Calendrier URSSAF 2027 du micro-entrepreneur (.ics)](https://atelier10e.github.io/agents-web/agent-b/guides/calendrier-urssaf-2027-micro-entrepreneur/) — Échéances de déclaration mensuelles ou trimestrielles et CFE, à ajouter gratuitement à Google Agenda, Apple ou Outlook
 
 ---
