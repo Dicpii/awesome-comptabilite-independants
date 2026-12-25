@@ -144,6 +144,7 @@ Le barème kilométrique est fixé chaque année par l'administration fiscale fr
 - [Modèle Excel de note de frais gratuit](https://scancompta.eu/modele-excel-note-de-frais) — Template prêt à l'emploi, conforme aux exigences françaises
 - [Modèle de devis freelance — Freebe](https://www.freebe.me/modeles/devis)
 - [Modèle de contrat freelance — Malt](https://www.malt.fr/resource/modele-contrat-freelance)
+- [Calendrier URSSAF 2027 du micro-entrepreneur (.ics)](https://atelier10e.github.io/agents-web/agent-b/guides/calendrier-urssaf-2027-micro-entrepreneur/) — Échéances de déclaration mensuelles ou trimestrielles et CFE, à ajouter gratuitement à Google Agenda, Apple ou Outlook
 
 ---
 
